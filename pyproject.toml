@@ -25,7 +25,7 @@ mlops-model = "mlops.registry:main"
 [dependency-groups]
 pipeline = [
   "pyspark>=3.5.1,<4.4",
-  "pyarrow>=14,<27",
+  "pyarrow>=14,<28",
   "feast>=0.40,<0.68",
   "evidently>=0.7,<0.8",
   "dagster>=1.8,<2",
